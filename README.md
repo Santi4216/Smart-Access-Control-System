@@ -10,14 +10,16 @@ I designed and developed this project as part of my Mechatronics Engineering stu
 
 ## The prototype
 
+<div align="center">
 <table>
   <tr>
     <td><img src="assets/prototype-photo.jpg" alt="Prototype house with the ESP32 and servos, the desktop application on a laptop and WhatsApp notifications on a phone" height="420"></td>
     <td><a href="assets/prototype-demo.mp4"><img src="assets/prototype-demo.gif" alt="Original application and prototype in operation" height="420"></a></td>
   </tr>
 </table>
+</div>
 
-*Original v1.0 of the project on the physical prototype: the cardboard house with its servos and wiring, the original desktop application on the laptop, and the WhatsApp notifications (alerts and command confirmations) on the phone. Click the animation to watch the full video (no audio). This recording is of the original version, not of v2.0.*
+<p align="center"><em>Original v1.0 of the project on the physical prototype: the cardboard house with its servos and wiring, the original desktop application on the laptop, and the WhatsApp notifications (alerts and command confirmations) on the phone. Click the animation to watch the full video (no audio). This recording is of the original version, not of v2.0.</em></p>
 
 Version 2.0 is a reorganized and better documented version of the original project, with fixes to the reconnection and state-display logic, automated tests and an English interface. The original v1.0 was demonstrated on the physical prototype (video above).
 
