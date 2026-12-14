@@ -2,7 +2,7 @@
 
 A desktop application (Python / PyQt5) and an ESP32-S3 controller that monitor and operate the door and two windows of a small prototype house over WiFi.
 
-![Interface preview (simulated data)](assets/interface-preview.png)
+<img src="assets/interface-preview.png" alt="Interface preview (simulated data)" width="450">
 
 *Interface preview rendered with simulated data by `tools/render_preview.py`; it is not a capture of the real prototype.*
 
