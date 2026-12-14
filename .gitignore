@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
+
+# Local settings and credentials
+config.json
+firmware/**/secrets.h
+.env
