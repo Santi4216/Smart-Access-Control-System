@@ -2,9 +2,9 @@
 
 A desktop application (Python / PyQt5) and an ESP32-S3 controller that monitor and operate the door and two windows of a small prototype house over WiFi.
 
-<img src="assets/interface-preview.png" alt="Interface preview (simulated data)" width="450">
+<p align="center"><img src="assets/interface-preview.png" alt="Interface preview (simulated data)" width="450"></p>
 
-*Interface preview rendered with simulated data by `tools/render_preview.py`; it is not a capture of the real prototype.*
+<p align="center"><em>Interface preview rendered with simulated data by <code>tools/render_preview.py</code>; it is not a capture of the real prototype.</em></p>
 
 I designed and developed this project as part of my Mechatronics Engineering studies at Universidad Militar Nueva Granada (Bogotá, Colombia). It started as a lab assignment (Services and APIs) in the Communications course.
 
