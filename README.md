@@ -6,7 +6,7 @@ A desktop application (Python / PyQt5) and an ESP32-S3 controller that monitor a
 
 <p align="center"><em>Interface preview rendered with simulated data by <code>tools/render_preview.py</code>; it is not a capture of the real prototype.</em></p>
 
-I designed and developed this project as part of my Mechatronics Engineering studies at Universidad Militar Nueva Granada (Bogotá, Colombia). It started as a lab assignment (Services and APIs) in the Communications course.
+I designed and built this project (the electronics, the prototype house, the firmware and the desktop application) as part of my Mechatronics Engineering studies at Universidad Militar Nueva Granada (Bogotá, Colombia). It started as a lab assignment (Services and APIs) in the Communications course.
 
 ## The prototype
 
