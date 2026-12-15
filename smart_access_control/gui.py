@@ -96,7 +96,7 @@ class MainWindow(QWidget):
 
     def _build_ui(self) -> None:
         self.setWindowTitle("Smart Access Control System")
-        self.resize(900, 760)
+        self.resize(680, 650)
         root = QVBoxLayout()
         root.setSpacing(15)
         root.setContentsMargins(20, 20, 20, 20)

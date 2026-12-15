@@ -10,12 +10,12 @@ PALETTES = {
         "status_border": "#bdc3c7",
     },
     "dark": {
-        "window": "#1a1a2e", "panel": "#16213e", "panel_border": "#0f3460",
+        "window": "#0b0b0d", "panel": "#131316", "panel_border": "#2a2a31",
         "text": "#ecf0f1", "muted": "#95a5a6", "button": "#2980b9",
         "button_text": "#ecf0f1", "button_hover": "#3498db", "button_pressed": "#1f618d",
-        "button_disabled": "#3a4a5e", "input_bg": "#16213e", "input_border": "#0f3460",
-        "title_bg": "#1a1a2e", "title_text": "#3498db", "status_bg": "#16213e",
-        "status_border": "#0f3460",
+        "button_disabled": "#3a3a42", "input_bg": "#131316", "input_border": "#2a2a31",
+        "title_bg": "#0b0b0d", "title_text": "#3498db", "status_bg": "#131316",
+        "status_border": "#2a2a31",
     },
 }
 
@@ -29,7 +29,7 @@ STATE_COLORS = {
     "dark": {
         "open": ("#ff6b5b", "#4a1f24", "#e74c3c"),
         "closed": ("#2ecc71", "#143d2a", "#27ae60"),
-        "unknown": ("#95a5a6", "#1f2a40", "#3a4a5e"),
+        "unknown": ("#95a5a6", "#1c1c21", "#3a3a42"),
     },
 }
 
